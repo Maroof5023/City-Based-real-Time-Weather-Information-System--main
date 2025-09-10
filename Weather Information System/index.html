@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City-Based Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-container">
+            <input type="text" id="cityInput" placeholder="Enter your city" oninput="showSuggestions()" onkeydown="handleKeyPress(event)" autocomplete="off"/>
+            <button onclick="searchCity()">Search</button>
+            <div id="suggestions"></div>
+        </div>
+
+        <div class="weather-display">
+            <h2 id="cityName">City Name</h2>
+            <div id="temp">--°C</div>
+            <div id="weatherDesc">Weather Description</div>
+            <div id="extra-info">
+                <p>Humidity: <span id="humidity">--%</span></p>
+                <p>Visibility: <span id="visibility">-- km</span></p>
+            </div>
+        </div>
+
+        <div id="errorContainer" style="color: red; margin-top: 20px;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
